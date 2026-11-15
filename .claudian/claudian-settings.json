@@ -39,7 +39,13 @@
       "enabled": true,
       "outputStyle": null,
       "promptSuggestions": false,
-      "discoveredOutputStyles": [],
+      "discoveredOutputStyles": [
+        "default",
+        "Proactive",
+        "Concise",
+        "Explanatory",
+        "Learning"
+      ],
       "modelAliases": {},
       "visibleModels": [
         "haiku",
@@ -48,7 +54,64 @@
         "fable"
       ],
       "sessionEnvironmentHash": "",
-      "selectedModels": []
+      "selectedModels": [
+        {
+          "value": "opus",
+          "label": "deepseek-v4-pro",
+          "description": "Custom Opus model (1M context)",
+          "resolvedModel": "deepseek-v4-pro[1M]",
+          "reasoningMetadataResolved": true,
+          "supportedEffortLevels": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        },
+        {
+          "value": "fable",
+          "label": "deepseek-v4-flash",
+          "description": "Custom Fable model",
+          "resolvedModel": "deepseek-v4-flash[1M]",
+          "reasoningMetadataResolved": true,
+          "supportedEffortLevels": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        },
+        {
+          "value": "sonnet",
+          "label": "deepseek-v4-pro",
+          "description": "Custom Sonnet model (1M context)",
+          "resolvedModel": "deepseek-v4-pro[1M]",
+          "reasoningMetadataResolved": true,
+          "supportedEffortLevels": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        },
+        {
+          "value": "haiku",
+          "label": "deepseek-v4-flash",
+          "description": "Custom Haiku model",
+          "resolvedModel": "deepseek-v4-flash",
+          "reasoningMetadataResolved": true,
+          "supportedEffortLevels": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ]
     },
     "codex": {
       "enabled": false,
@@ -61,7 +124,6 @@
       "installationMethodsByHost": {
         "device:4cb2082a-e683-4fb5-8bcc-33a4c40389f0": "native-windows",
         "device:39cd1c87-8a08-4f2a-830d-129caa68d8b0": "native-windows",
-        "device:2fdfdbbe-4e88-433c-81b8-9b7963458bd0": "native-windows",
         "device-8a9fdca9b0b4178a5ff7747c82cd593dd18d63e04ef69cf42d0c781927f85b48": "native-windows"
       },
       "wslDistroOverridesByHost": {},
