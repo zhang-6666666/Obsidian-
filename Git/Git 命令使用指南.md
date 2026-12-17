@@ -48,10 +48,10 @@ git config --global user.name "你的名字"
 git config --global user.email "你的邮箱@example.com"
 ```
 
-| 参数 | 含义 |
-|------|------|
-| `--global` | 全局配置，对本电脑上所有 Git 仓库生效 |
-| `user.name` | 你的名字（会出现在提交记录里） |
+| 参数           | 含义                      |
+| ------------ | ----------------------- |
+| `--global`   | 全局配置，对本电脑上所有 Git 仓库生效   |
+| `user.name`  | 你的名字（会出现在提交记录里）         |
 | `user.email` | 你的邮箱（一般和 GitHub 注册邮箱一致） |
 
 查看当前配置：

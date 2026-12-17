@@ -21,55 +21,30 @@
       ],
       "navRainbow": {
         "mode": "none",
-        "balanceHueLuminance": true,
-        "separateThemeColors": false,
+        "intensity": 100,
         "shortcuts": {
-          "enabled": false,
-          "firstColor": "#ef4444",
-          "lastColor": "#8b5cf6",
-          "darkFirstColor": "#ef4444",
-          "darkLastColor": "#8b5cf6",
-          "transitionStyle": "rgb"
+          "theme": "none"
         },
         "recent": {
-          "enabled": false,
-          "firstColor": "#ef4444",
-          "lastColor": "#8b5cf6",
-          "darkFirstColor": "#ef4444",
-          "darkLastColor": "#8b5cf6",
-          "transitionStyle": "rgb"
+          "theme": "none"
         },
         "folders": {
-          "enabled": true,
-          "firstColor": "#ef4444",
-          "lastColor": "#8b5cf6",
-          "darkFirstColor": "#fb7185",
-          "darkLastColor": "#c084fc",
-          "transitionStyle": "hue",
+          "theme": "rainbow",
           "scope": "root"
         },
         "tags": {
-          "enabled": false,
-          "firstColor": "#ef4444",
-          "lastColor": "#8b5cf6",
-          "darkFirstColor": "#fb7185",
-          "darkLastColor": "#c084fc",
-          "transitionStyle": "hue",
+          "theme": "none",
           "scope": "root"
         },
         "properties": {
-          "enabled": false,
-          "firstColor": "#ef4444",
-          "lastColor": "#8b5cf6",
-          "darkFirstColor": "#fb7185",
-          "darkLastColor": "#c084fc",
-          "transitionStyle": "hue",
+          "theme": "none",
           "scope": "root"
         }
       }
     }
   ],
   "vaultProfile": "default",
+  "navRainbowThemes": [],
   "vaultTitle": "navigation",
   "syncModes": {
     "vaultProfile": "synced",
@@ -101,15 +76,17 @@
     "uiScale": "synced"
   },
   "createNewNotesInNewTab": false,
+  "enableInlineRename": true,
   "autoRevealActiveFile": true,
   "autoRevealShortestPath": true,
   "autoRevealIgnoreRightSidebar": true,
   "autoRevealIgnoreOtherWindows": true,
   "paneTransitionDuration": 150,
-  "multiSelectModifier": "cmdCtrl",
   "enterToOpenFiles": false,
   "shiftEnterOpenContext": "tab",
   "cmdCtrlEnterOpenContext": "split",
+  "multiSelectModifier": "cmdCtrl",
+  "openFilesOnMultiSelect": true,
   "mouseBackForwardAction": "history",
   "startView": "files",
   "showInfoButtons": true,
@@ -188,7 +165,6 @@
   "showSectionIcons": true,
   "showShortcuts": true,
   "shortcutBadgeDisplay": "index",
-  "skipAutoScroll": false,
   "showRecentNotes": true,
   "hideRecentNotes": "none",
   "pinRecentNotesWithShortcuts": false,
@@ -207,6 +183,7 @@
   "folderNoteOpenLocation": "current-tab",
   "showNearestFolderNoteInSidebar": true,
   "showTags": true,
+  "tagSource": "all",
   "showTagIcons": true,
   "showAllTagsFolder": true,
   "showUntagged": true,
@@ -255,6 +232,7 @@
   "frontmatterColorField": "color",
   "frontmatterBackgroundField": "background",
   "frontmatterNameField": "",
+  "frontmatterNameFormat": "{{name}}",
   "frontmatterCreatedField": "",
   "frontmatterModifiedField": "",
   "frontmatterDateFormat": "",
@@ -296,11 +274,13 @@
   "prioritizeColoredFileTags": true,
   "showFileTagAncestors": false,
   "showFileTagsInCompactMode": false,
+  "fileTagClickSelectsTag": true,
   "showFileProperties": true,
   "colorFileProperties": true,
   "prioritizeColoredFileProperties": true,
   "showFilePropertiesInCompactMode": false,
   "showPropertiesOnSeparateRows": false,
+  "filePropertyClickSelectsProperty": true,
   "enablePropertyInternalLinks": true,
   "enablePropertyExternalLinks": true,
   "textCountDisplay": "none",
@@ -583,7 +563,7 @@
     "#404040",
     "#404040"
   ],
-  "lastShownVersion": "3.5.0",
+  "lastShownVersion": "3.6.2",
   "rootTagOrder": [],
   "rootPropertyOrder": []
 }
